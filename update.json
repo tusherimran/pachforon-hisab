@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.1/PachforonHisab-v2.1.apk",
+  "notes": "লেখার ঘরে ড্যাশ বর্ডার, বিক্রি আর রেখেছির একটাই সেভ বাটন। হিসাব ফোনের Documents ফোল্ডারে নিজে নিজে ব্যাকআপ থাকে, আনইনস্টল করলেও ফেরত আসবে।"
+}

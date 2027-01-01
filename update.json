@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.6/PachforonHisab-v2.6.apk",
-  "notes": "নাম্বার সাজেশন পুরোপুরি বন্ধ। স্টাফের নাম চেপে ধরলেই সিলেক্ট হবে। বাজারের টাকাগুলো লাইন ভরে সাজবে। ব্যাক বাটনে আগে কিবোর্ড নামবে।"
+  "versionCode": 9,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.7/PachforonHisab-v2.7.apk",
+  "notes": "উপরের প্রফিট আর জমায় চাপ দিলে ভেতরে সব হিসাব দেখাবে, ওখান থেকেই বদলানো বা মোছা যাবে। নতুন আপডেট এলে সাথে সাথে জানালা আসবে।"
 }

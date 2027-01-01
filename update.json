@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.4/PachforonHisab-v2.4.apk",
-  "notes": "ছুটির হিসাব সবার জন্য নয়, স্টাফ যোগ বা তথ্য বদলানোর সময় বেছে নেওয়া যাবে। ফোনের ব্যাক বাটনে আগের পেজে যাবে, উপরে শুধু এরো চিহ্ন।"
+  "versionCode": 7,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.5/PachforonHisab-v2.5.apk",
+  "notes": "টাকা লিখতে গেলে নাম্বার সাজেশন আর আসবে না। স্টাফ চেপে ধরে সিলেক্ট করে ডিলিট করা যাবে। পেজ বদলালে অ্যানিমেশন হবে। রাত বারোটার পর বাজার, বিক্রি বা বাসায় নেওয়ার হিসাব বাকি থাকলে নোটিফিকেশন আসবে।"
 }

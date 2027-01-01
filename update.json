@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.7/PachforonHisab-v2.7.apk",
-  "notes": "উপরের প্রফিট আর জমায় চাপ দিলে ভেতরে সব হিসাব দেখাবে, ওখান থেকেই বদলানো বা মোছা যাবে। নতুন আপডেট এলে সাথে সাথে জানালা আসবে।"
+  "versionCode": 10,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.8/PachforonHisab-v2.8.apk",
+  "notes": "রিপোর্ট পেজে থিম অপশন এসেছে। ডার্ক মোড আগেরটাই, লাইট মোডে সাদা হালকা লুক।"
 }

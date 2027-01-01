@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.9/PachforonHisab-v2.9.apk",
-  "notes": "ডার্ক মোডে ঘরের হালকা লেখাগুলো আরেকটু স্পষ্ট করা হয়েছে। থিম অপশন রিপোর্ট পেজে।"
+  "versionCode": 12,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v3.0/PachforonHisab-v3.0.apk",
+  "notes": "বাজার যোগ করলে কিবোর্ড আর ধাক্কা খাবে না, ওই জায়গাতেই থাকবে। বাজারের টাকা লাইন ভরে সাজবে। মোছার জানালা ছোট হবে।"
 }

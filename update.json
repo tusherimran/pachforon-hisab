@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.5/PachforonHisab-v2.5.apk",
-  "notes": "টাকা লিখতে গেলে নাম্বার সাজেশন আর আসবে না। স্টাফ চেপে ধরে সিলেক্ট করে ডিলিট করা যাবে। পেজ বদলালে অ্যানিমেশন হবে। রাত বারোটার পর বাজার, বিক্রি বা বাসায় নেওয়ার হিসাব বাকি থাকলে নোটিফিকেশন আসবে।"
+  "versionCode": 8,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.6/PachforonHisab-v2.6.apk",
+  "notes": "নাম্বার সাজেশন পুরোপুরি বন্ধ। স্টাফের নাম চেপে ধরলেই সিলেক্ট হবে। বাজারের টাকাগুলো লাইন ভরে সাজবে। ব্যাক বাটনে আগে কিবোর্ড নামবে।"
 }

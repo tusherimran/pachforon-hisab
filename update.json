@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.2/PachforonHisab-v2.2.apk",
-  "notes": "স্টাফদের ছুটির হিসাব। 2 দিন ছুটি পাওনা, না কাটালে এক্সট্রা বেতন, বেশি কাটালে কাটা। এক দিন = বেতন ভাগ 30। স্টাফের নামে চাপ দিয়ে ছুটি বসান।"
+  "versionCode": 6,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v2.4/PachforonHisab-v2.4.apk",
+  "notes": "ছুটির হিসাব সবার জন্য নয়, স্টাফ যোগ বা তথ্য বদলানোর সময় বেছে নেওয়া যাবে। ফোনের ব্যাক বাটনে আগের পেজে যাবে, উপরে শুধু এরো চিহ্ন।"
 }

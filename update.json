@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v3.0/PachforonHisab-v3.0.apk",
-  "notes": "বাজার যোগ করলে কিবোর্ড আর ধাক্কা খাবে না, ওই জায়গাতেই থাকবে। বাজারের টাকা লাইন ভরে সাজবে। মোছার জানালা ছোট হবে।"
+  "versionCode": 13,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/tusherimran/pachforon-hisab/releases/download/v3.1/PachforonHisab-v3.1.apk",
+  "notes": "স্টাফের টাকা যোগ আর বিক্রি সেভ করলেও কিবোর্ড ধাক্কা খাবে না, ওই জায়গাতেই থাকবে।"
 }
